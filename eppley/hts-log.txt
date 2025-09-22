@@ -1,0 +1,49 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 15 Sep 2025 20:16:13 at https://web.archive.org/web/20250427105131/http://www.eppleylab.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://web.archive.org/web/20250427105131/http://www.eppleylab.com/ -O1 "C:\Users\drewk\eppley_original\eppley" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+20:18:12	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/feed/
+20:18:12	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/feed/ to https://web.archive.org/web/20240801144437/http://www.eppleylab.com/feed/
+20:18:12	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/comments/feed/
+20:18:12	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/comments/feed/ to https://web.archive.org/web/20220424133003/http://www.eppleylab.com/comments/feed/
+20:18:12	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/sample-page/feed/
+20:18:12	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/sample-page/feed/ to https://web.archive.org/web/20201017220358/http://www.eppleylab.com/sample-page/feed/
+20:19:07	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/history/
+20:19:07	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/history/ to https://web.archive.org/web/20250427094541/http://www.eppleylab.com/history/
+20:19:07	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/introduction-to-solar-radiation-measurements/
+20:19:07	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/introduction-to-solar-radiation-measurements/ to https://web.archive.org/web/20250427105020/http://www.eppleylab.com/introduction-to-solar-radiation-measurements/
+20:19:07	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/applications/
+20:19:07	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/applications/ to https://web.archive.org/web/20250512212031/http://www.eppleylab.com/applications/
+20:19:07	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/
+20:19:07	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/ to https://web.archive.org/web/20250512215111/http://www.eppleylab.com/instrument-list/
+20:19:07	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/automatic-solar-tracker/
+20:19:07	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/automatic-solar-tracker/ to https://web.archive.org/web/20250427104838/http://www.eppleylab.com/instrument-list/automatic-solar-tracker/
+20:19:07	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/black-white-pyranometer/
+20:19:07	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/black-white-pyranometer/ to https://web.archive.org/web/20250512205658/http://www.eppleylab.com/instrument-list/black-white-pyranometer/
+20:19:08	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/global-precision-pyranometer/
+20:19:08	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/global-precision-pyranometer/ to https://web.archive.org/web/20250427105055/http://www.eppleylab.com/instrument-list/global-precision-pyranometer/
+20:19:08	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/normal-incidence-pyrheliometer/
+20:19:08	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/normal-incidence-pyrheliometer/ to https://web.archive.org/web/20250318035745/http://www.eppleylab.com/instrument-list/normal-incidence-pyrheliometer/
+20:19:08	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/precision-infared-radiometer/
+20:19:08	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/precision-infared-radiometer/ to https://web.archive.org/web/20250405135119/http://www.eppleylab.com/instrument-list/precision-infared-radiometer/
+20:19:08	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/standard-precision-pyranometer/
+20:19:08	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/standard-precision-pyranometer/ to https://web.archive.org/web/20250427102330/http://www.eppleylab.com/instrument-list/standard-precision-pyranometer/
+20:19:08	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/shade-disk-kit/
+20:19:08	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/shade-disk-kit/ to https://web.archive.org/web/20250427094651/http://www.eppleylab.com/instrument-list/shade-disk-kit/
+20:19:08	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/total-ultraviolet-radiometer/
+20:19:08	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/total-ultraviolet-radiometer/ to https://web.archive.org/web/20250427094618/http://www.eppleylab.com/instrument-list/total-ultraviolet-radiometer/
+20:19:08	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/ventilator/
+20:19:08	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/ventilator/ to https://web.archive.org/web/20250427101509/http://www.eppleylab.com/instrument-list/ventilator/
+20:19:08	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/instrument-specifications/
+20:19:08	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/instrument-list/instrument-specifications/ to https://web.archive.org/web/20250427090241/http://www.eppleylab.com/instrument-list/instrument-specifications/
+20:19:08	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/calibrations/
+20:19:08	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/calibrations/ to https://web.archive.org/web/20250512202436/http://www.eppleylab.com/calibrations/
+20:19:08	Warning: 	FOUND for https://web.archive.org/web/20250427105131/http://www.eppleylab.com/contact/
+20:19:08	Warning: 	File has moved from https://web.archive.org/web/20250427105131/http://www.eppleylab.com/contact/ to https://web.archive.org/web/20250427110748/http://www.eppleylab.com/contact/
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 minutes 55 seconds : 66 links scanned, 46 files written (2001310 bytes overall) [1100053 bytes received at 6286 bytes/sec], 1437053 bytes transferred using HTTP compression in 22 files, ratio 26%, 6.1 requests per connection
+(No errors, 38 warnings, 0 messages)

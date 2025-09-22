@@ -1,0 +1,142 @@
+/*
+Theme Name: Eppley
+Author: Eyecitemedia, LLC
+Author URI: http://www.eyecitemedia.com
+Description: Custom Child Theme for Eppley Lab
+Version: 1.0
+Template: Divi
+*/
+#top-header, #top-header div {
+	padding:0 !important;
+}
+#top-header .et_pb_row{
+	padding-top:14px !important;
+}
+#top-header div {
+	margin-top:0 !important;
+	margin-bottom:0 !important;
+	line-height:0 !important;
+}
+#top-header .container {
+	padding-top:0 !important;
+}
+#top-header .et_pb_column_3_4 {
+	margin-right: 27px !important;
+}
+#top-header .et_pb_column_1_4{
+	padding-top:10px !important;
+}
+#top-header .searchform {
+	border:1px solid #000 !important;
+	display:inline-block !important;
+	background-color:#fff !important;
+	padding:1px 1px 1px 3px !important;
+}
+#top-header .searchform input[type="image"] {
+	margin-top:2px !important;
+	display:inline-block !important;
+}
+#top-header .search-field, #top-header input[type="search"] {
+	outline: none !important;
+	border-color: #fff !important;
+	-webkit-box-shadow: none !important;
+	box-shadow: none !important;
+	border-width:0 !important;
+	padding:0 !important;
+-size:11px !important;
+	display:inline-block !important;
+}
+#top-header .search-field:focus, #top-header input[type="search"]:focus {
+	outline:none !important;
+}
+#top-header .contactimg {
+	padding-bottom:11px !important;
+}
+.et_header_style_centered #top-menu > li > a {
+	padding-bottom:0 !important;
+}
+.et_pb_text ul {
+	list-style: none;
+	padding:0;
+	margin:0;
+}
+.et_pb_text li {
+	padding-left: 1em;
+	text-indent: -.7em;
+}
+.et_pb_text li:before, #top-menu li li a:before {
+	content: "• ";
+	color: #ffd64f;
+}
+body.page .et_pb_text a{ font-weight:bold !important; color:#000 !important; }
+.callout, body.page .et_pb_text a.callout{
+	background-color:#231f20 !important;
+	color:#ffd64f !important;
+	text-transform:uppercase !important;
+	font-size:.75em !important;
+	padding:.5em 1em !important;
+	margin-top:1em !important;
+	display:inline-block !important;
+	border:1px solid #fff !important;
+	font-weight:normal !important; 
+}
+#history-header{
+	font-weight:bold !important;
+	text-transform:uppercase !important;
+	color:#0c0b0b !important;
+	padding:0 !important;
+	margin:0 !important;
+    -webkit-margin-before: 0 !important;
+    -webkit-margin-after: 0 !important;
+	font-family:Arial, Helvetica, sans-serif !important;
+	font-size:80px !important;
+	padding-top:18px !important;
+}
+.footer-contact{ display:inline-block !important; margin-left:3em !important; }
+.instraument img, .et_pb_gallery_image img{ border:1px solid #EEE !important; padding:7px !important; }
+#top-menu li.current-menu-item > a, #top-menu li.current-menu-ancestor > a{ color: #ffd64f !important; }
+#top-menu li li a{ padding:3px 7px !important; white-space:nowrap !important; }
+#top-menu li li{ padding:0 !important; }
+.nav li ul{ border-color:#231f20 !important; padding:7px 0 !important; width:350px !important; }
+#top-header .container{
+	background-image:url(../../../../../../20250317021125im_/http_/www.eppleylab.com/wp-content/themes/Eppley/assets/img/usamade.png) !important;
+	background-attachment:inherit !important;
+	background-repeat:no-repeat !important;
+	background-position:top right !important;
+}
+.hide-background{ background-image:none !important; }
+ @media (max-width: 1085px) {
+ #top-header {
+ display:none !important;
+}
+}
+@media (min-width: 1085px) {
+ .logo_container {
+ display:none !important;
+}
+}
+@media (min-width: 981px){
+#main-content .container:before {
+    background-color: #fff !important;
+}
+}
+/*
+     FILE ARCHIVED ON 19:42:47 Apr 28, 2025 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 00:12:36 Sep 16, 2025.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.637
+  exclusion.robots: 0.027
+  exclusion.robots.policy: 0.013
+  esindex: 0.017
+  cdx.remote: 8.164
+  LoadShardBlock: 64.98 (3)
+  PetaboxLoader3.datanode: 106.205 (4)
+  load_resource: 250.207
+  PetaboxLoader3.resolve: 89.286
+*/
